@@ -1,5 +1,7 @@
 # Truth Arbitrage
 
+![Truth Arbitrage cover: price has spreads, and so does truth](docs/cover.jpg)
+
 > **A decentralized narrative intelligence terminal that finds truth gaps across languages.**
 >
 > 价格有价差，真相也有。
